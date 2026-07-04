@@ -1,0 +1,6 @@
+{
+  "name": "Cyber Safety Hub",
+  "description": "An interactive animated website to learn about cyber safety, threats, and strong passwords.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
